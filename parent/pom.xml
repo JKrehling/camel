@@ -61,7 +61,7 @@
         <activemq-artemis-version>2.42.0</activemq-artemis-version>
         <allegro-converter-version>0.3.0</allegro-converter-version>
         <amazon-kinesis-client-version>2.6.0</amazon-kinesis-client-version>
-        <angus-mail-version>2.0.4</angus-mail-version>
+        <angus-mail-version>2.0.5</angus-mail-version>
         <apacheds-version>2.0.0.AM27</apacheds-version>
         <apache-drill-version>1.22.0</apache-drill-version>
         <arangodb-java-version>7.22.0</arangodb-java-version>
@@ -69,7 +69,7 @@
         <ascii-table-version>1.8.0</ascii-table-version>
         <asm-version>9.8</asm-version>
         <asn1bean-version>1.14.0</asn1bean-version>
-        <assertj-version>3.27.5</assertj-version>
+        <assertj-version>3.27.6</assertj-version>
         <asterisk-java-version>3.41.0</asterisk-java-version>
         <atlassian-fugue-version>6.1.2</atlassian-fugue-version>
         <atmosphere-version>3.0.13</atmosphere-version>
@@ -77,21 +77,21 @@
         <avro-ipc-jetty-version>1.12.0</avro-ipc-jetty-version>
         <avro-ipc-netty-version>1.12.0</avro-ipc-netty-version>
         <awaitility-version>4.3.0</awaitility-version>
-        <aws-java-sdk2-version>2.34.0</aws-java-sdk2-version>
+        <aws-java-sdk2-version>2.34.4</aws-java-sdk2-version>
         <aws-xray-version>2.19.0</aws-xray-version>
         <azure-sdk-bom-version>1.2.38</azure-sdk-bom-version>
         <azure-storage-blob-changefeed-version>12.0.0-beta.31</azure-storage-blob-changefeed-version>
         <beanio-version>3.2.1</beanio-version>
         <bouncycastle-version>1.82</bouncycastle-version>
         <box-java-sdk-version>4.16.3</box-java-sdk-version>
-        <braintree-gateway-version>3.44.0</braintree-gateway-version>
+        <braintree-gateway-version>3.45.0</braintree-gateway-version>
         <build-helper-maven-plugin-version>3.6.1</build-helper-maven-plugin-version>
         <bytebuddy-version>1.17.7</bytebuddy-version>
         <c3p0-version>0.11.2</c3p0-version>
         <caffeine-version>3.2.2</caffeine-version>
         <californium-version>3.14.0</californium-version>
         <californium-scandium-version>3.11.0</californium-scandium-version>
-        <camel-lsp-version>1.33.0</camel-lsp-version>
+        <camel-lsp-version>1.34.0</camel-lsp-version>
         <camunda-version>7.23.0</camunda-version>
         <cassandra-driver-version>4.19.0</cassandra-driver-version>
         <jta-api-1.2-version>1.2</jta-api-1.2-version>
@@ -116,7 +116,7 @@
         <commons-exec-version>1.5.0</commons-exec-version>
         <commons-io-version>2.20.0</commons-io-version>
         <commons-lang-version>2.6</commons-lang-version>
-        <commons-lang3-version>3.18.0</commons-lang3-version>
+        <commons-lang3-version>3.19.0</commons-lang3-version>
         <commons-logging-version>1.3.5</commons-logging-version>
         <commons-math3-version>3.6.1</commons-math3-version>
         <commons-net-version>3.12.0</commons-net-version>
@@ -135,8 +135,8 @@
         <cxf-xjc-utils-version>4.1.0</cxf-xjc-utils-version>
         <daffodil-version>3.10.0</daffodil-version>
         <dapr-version>1.16.0</dapr-version>
-        <datasonnet-mapper-version>3.0.1.1</datasonnet-mapper-version>
-        <debezium-version>3.2.2.Final</debezium-version>
+        <datasonnet-mapper-version>3.0.1.3</datasonnet-mapper-version>
+        <debezium-version>3.2.3.Final</debezium-version>
         <debezium-mysql-connector-version>9.4.0</debezium-mysql-connector-version>
         <derby-version>10.16.1.1</derby-version>
         <digitalocean-api-client-version>2.17</digitalocean-api-client-version>
@@ -165,7 +165,7 @@
         <formatter-maven-plugin-version>2.29.0</formatter-maven-plugin-version>
         <ftpserver-version>1.2.1</ftpserver-version>
         <freemarker-version>2.3.34</freemarker-version>
-        <fory-version>0.12.2</fory-version>
+        <fory-version>0.12.3</fory-version>
         <geronimo-annotation-1.0-spec-version>1.1.1</geronimo-annotation-1.0-spec-version>
         <geronimo-annotation-1.2-spec-version>1.0</geronimo-annotation-1.2-spec-version>
         <geronimo-atinject-1.0-spec-version>1.0</geronimo-atinject-1.0-spec-version>
@@ -185,10 +185,10 @@
         <jakarta-transaction-api-version>2.0.1</jakarta-transaction-api-version>
         <jakarta-jws-api-version>3.0.0</jakarta-jws-api-version>
         <jaxb-core-version>4.0.5</jaxb-core-version>
-        <jaxb-impl-version>4.0.5</jaxb-impl-version>
+        <jaxb-impl-version>4.0.6</jaxb-impl-version>
         <jaxb-osgi-version>4.0.5</jaxb-osgi-version>
-        <jaxb-xjc-version>4.0.5</jaxb-xjc-version>
-        <jaxb-jxc-version>4.0.5</jaxb-jxc-version>
+        <jaxb-xjc-version>4.0.6</jaxb-xjc-version>
+        <jaxb-jxc-version>4.0.6</jaxb-jxc-version>
         <gmavenplus-plugin-version>4.2.1</gmavenplus-plugin-version>
         <google-auth-library-oauth2-http-version>1.39.1</google-auth-library-oauth2-http-version>
         <google-api-client-version>2.8.1</google-api-client-version>
@@ -201,12 +201,12 @@
         <google-cloud-core-version>2.60.2</google-cloud-core-version>
         <google-cloud-functions-version>2.69.0</google-cloud-functions-version>
         <google-cloud-http-client-version>1.47.1</google-cloud-http-client-version>
-        <google-cloud-pubsub-version>1.141.4</google-cloud-pubsub-version>
-        <google-cloud-pubsublite-version>1.15.15</google-cloud-pubsublite-version>
-        <google-cloud-secretmanager-version>2.74.0</google-cloud-secretmanager-version>
-        <google-cloud-storage-version>2.57.0</google-cloud-storage-version>
+        <google-cloud-pubsub-version>1.141.5</google-cloud-pubsub-version>
+        <google-cloud-pubsublite-version>1.15.16</google-cloud-pubsublite-version>
+        <google-cloud-secretmanager-version>2.75.0</google-cloud-secretmanager-version>
+        <google-cloud-storage-version>2.58.0</google-cloud-storage-version>
         <graaljs-version>25.0.0</graaljs-version>
-        <graphql-java-version>24.2</graphql-java-version>
+        <graphql-java-version>24.3</graphql-java-version>
         <greenmail-version>2.1.5</greenmail-version>
         <grizzly-websockets-version>2.4.4</grizzly-websockets-version>
         <groovy-version>4.0.28</groovy-version>
@@ -217,7 +217,7 @@
         <gson-version>2.13.2</gson-version>
         <guava-version>33.5.0-jre</guava-version>
         <guice3-version>3.0</guice3-version>
-        <h2-version>2.3.232</h2-version>
+        <h2-version>2.4.240</h2-version>
         <hadoop3-version>3.4.2</hadoop3-version>
         <hamcrest-version>3.0</hamcrest-version>
         <hapi-version>2.6.0</hapi-version>
@@ -236,7 +236,7 @@
         <httpclient4-version>4.5.14</httpclient4-version>
         <httpasyncclient-version>4.1.5</httpasyncclient-version>
         <huaweicloud-obs-version>3.25.7</huaweicloud-obs-version>
-        <huaweicloud-sdk-version>3.1.167</huaweicloud-sdk-version>
+        <huaweicloud-sdk-version>3.1.168</huaweicloud-sdk-version>
         <ibm-secrets-manager-version>2.0.22</ibm-secrets-manager-version>
         <ical4j-version>4.1.1</ical4j-version>
         <icu4j-version>77.1</icu4j-version>
@@ -259,7 +259,7 @@
         <jasypt-version>1.9.3</jasypt-version>
         <java-grok-version>0.1.9</java-grok-version>
         <java-util-version>4.1.0</java-util-version>
-        <jnats-version>2.22.0</jnats-version>
+        <jnats-version>2.23.0</jnats-version>
         <javacc-maven-plugin-version>3.1.1</javacc-maven-plugin-version>
         <javacrumbs-version>0.22</javacrumbs-version>
         <javaparser-version>3.13.10</javaparser-version>
@@ -276,7 +276,7 @@
         <jakarta-xml-soap-api-version>3.0.2</jakarta-xml-soap-api-version>
         <jakarta-xml-ws-api-version>4.0.2</jakarta-xml-ws-api-version>
         <glassfish-javax-json>1.1.4</glassfish-javax-json>
-        <glassfish-jaxb-runtime-version>4.0.5</glassfish-jaxb-runtime-version>
+        <glassfish-jaxb-runtime-version>4.0.6</glassfish-jaxb-runtime-version>
         <jaxb2-maven-plugin-version>3.3.0</jaxb2-maven-plugin-version>
         <jaxp-ri-version>1.4.5</jaxp-ri-version>
         <jboss-el-api_3.0_spec-version>2.0.0.Final</jboss-el-api_3.0_spec-version>
@@ -342,7 +342,7 @@
         <leveldbjni-version>1.8</leveldbjni-version>
         <leveldb-api-version>0.12</leveldb-api-version>
         <leveldb-version>0.12</leveldb-version>
-        <libphonenumber-version>9.0.14</libphonenumber-version>
+        <libphonenumber-version>9.0.15</libphonenumber-version>
         <!-- virtual dependency only used by Eclipse m2e -->
         <lifecycle-mapping-version>1.0.0</lifecycle-mapping-version>
         <log4j2-version>2.24.3</log4j2-version>
@@ -362,7 +362,7 @@
         <maven-jar-plugin-version>3.4.2</maven-jar-plugin-version>
         <maven-javadoc-plugin-version>3.12.0</maven-javadoc-plugin-version>
         <maven-maven-plugin-descriptor-version>2.2.1</maven-maven-plugin-descriptor-version>
-        <maven-owasp-plugin-version>12.1.5</maven-owasp-plugin-version>
+        <maven-owasp-plugin-version>12.1.6</maven-owasp-plugin-version>
         <maven-plugin-plugin-version>3.15.1</maven-plugin-plugin-version>
         <maven-plugin-annotations-version>3.15.1</maven-plugin-annotations-version>
         <maven-plugin-testing-harness-version>3.3.0</maven-plugin-testing-harness-version>
@@ -412,7 +412,7 @@
         <opensearch-testcontainers-version>2.1.3</opensearch-testcontainers-version>
         <openstack4j-version>3.12</openstack4j-version>
         <opentelemetry-version>1.54.1</opentelemetry-version>
-        <opentelemetry-log4j2-version>2.20.0-alpha</opentelemetry-log4j2-version>
+        <opentelemetry-log4j2-version>2.20.1-alpha</opentelemetry-log4j2-version>
         <opentelemetry-incubator-version>1.43.0-alpha</opentelemetry-incubator-version>
         <opentelemetry-alpha-version>1.27.0-alpha</opentelemetry-alpha-version>
         <optaplanner-version>10.1.0</optaplanner-version>
@@ -449,7 +449,7 @@
         <reactive-streams-version>1.0.4</reactive-streams-version>
         <reactor-version>3.7.11</reactor-version>
         <reactor-netty-version>1.2.10</reactor-netty-version>
-        <redisson-version>3.51.0</redisson-version>
+        <redisson-version>3.52.0</redisson-version>
         <resilience4j-version>2.3.0</resilience4j-version>
         <rest-assured-version>5.5.6</rest-assured-version>
         <roaster-version>2.30.1.Final</roaster-version>
@@ -497,7 +497,7 @@
         <swagger-openapi3-version>2.2.36</swagger-openapi3-version>
         <swagger-java-parser-version>1.0.65</swagger-java-parser-version>
         <swagger-openapi3-java-parser-version>2.1.34</swagger-openapi3-java-parser-version>
-        <swagger-request-validator-version>2.45.1</swagger-request-validator-version>
+        <swagger-request-validator-version>2.46.0</swagger-request-validator-version>
         <stax-api-version>1.0.1</stax-api-version>
         <stringtemplate-version>4.3.4</stringtemplate-version>
         <tahu-version>1.0.14</tahu-version>
@@ -1790,6 +1790,11 @@
             <dependency>
                 <groupId>org.apache.camel</groupId>
                 <artifactId>camel-kamelet</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.camel</groupId>
+                <artifactId>camel-keycloak</artifactId>
                 <version>${project.version}</version>
             </dependency>
             <dependency>

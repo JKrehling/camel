@@ -39,7 +39,6 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
 
-import org.apache.camel.FailedToCreateRouteException;
 import org.apache.camel.catalog.CamelCatalog;
 import org.apache.camel.catalog.DefaultCamelCatalog;
 import org.apache.camel.dsl.jbang.core.common.CommandLineHelper;
@@ -956,6 +955,10 @@ public class Run extends CamelCommand {
 
         // merge existing dependencies with --deps
         addDependencies(RuntimeUtil.getDependenciesAsArray(profileProperties));
+
+        // Add runtime-specific dependencies
+        addRuntimeSpecificDependenciesFromProperties(profileProperties);
+
         if (!dependencies.isEmpty()) {
             var joined = String.join(",", dependencies);
             main.addInitialProperty(DEPENDENCIES, joined);
@@ -1002,13 +1005,30 @@ public class Run extends CamelCommand {
             // run default in current JVM with same camel version
             try {
                 return runKameletMain(main);
-            } catch (FailedToCreateRouteException ex) {
+            } catch (Exception ex) {
                 if (ignoreLoadingError) {
                     printer().printErr(ex);
                     return 0;
                 }
                 throw ex;
             }
+        }
+    }
+
+    private void addRuntimeSpecificDependenciesFromProperties(Properties profileProperties) {
+        if (profileProperties == null)
+            return;
+
+        String runtimeSpecificDeps = null;
+
+        switch (runtime) {
+            case main -> runtimeSpecificDeps = profileProperties.getProperty(DEPENDENCIES_MAIN);
+            case springBoot -> runtimeSpecificDeps = profileProperties.getProperty(DEPENDENCIES_SPRING_BOOT);
+            case quarkus -> runtimeSpecificDeps = profileProperties.getProperty(DEPENDENCIES_QUARKUS);
+        }
+
+        if (runtimeSpecificDeps != null && !runtimeSpecificDeps.isEmpty()) {
+            addDependencies(runtimeSpecificDeps.split(","));
         }
     }
 
@@ -1079,6 +1099,7 @@ public class Run extends CamelCommand {
         eq.port = this.port;
         eq.managementPort = this.managementPort;
         eq.gav = this.gav;
+        eq.runtime = this.runtime;
         if (eq.gav == null) {
             if (eq.name == null) {
                 eq.name = "jbang-run-dummy";
@@ -1187,6 +1208,7 @@ public class Run extends CamelCommand {
         eq.managementPort = this.managementPort;
         eq.gav = this.gav;
         eq.repositories = this.repositories;
+        eq.runtime = this.runtime;
         if (eq.gav == null) {
             if (eq.name == null) {
                 eq.name = "jbang-run-dummy";

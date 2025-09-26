@@ -35,6 +35,7 @@ import org.w3c.dom.NodeList;
 import org.apache.camel.dsl.jbang.core.common.CommandLineHelper;
 import org.apache.camel.dsl.jbang.core.common.RuntimeType;
 import org.apache.camel.dsl.jbang.core.common.XmlHelper;
+import org.apache.camel.main.util.VersionHelper;
 import org.apache.camel.tooling.maven.MavenGav;
 import org.apache.camel.util.CamelCaseOrderedProperties;
 import org.apache.camel.util.FileUtil;
@@ -59,6 +60,8 @@ public class DependencyList extends Export {
     @Override
     public Integer doCall() throws Exception {
         this.quiet = true; // be quiet and generate from fresh data to ensure the output is up-to-date
+        this.ignoreLoadingError = true; // also attempt to update for source files that are partly complete so ignore errors
+        this.lazyBean = true;
         return super.doCall();
     }
 
@@ -150,6 +153,13 @@ public class DependencyList extends Export {
                     // version
                     if (v == null && g.equals("org.apache.camel")) {
                         v = camelVersion;
+                    }
+                    if (v == null && g.equals("org.apache.camel.kamelets")) {
+                        if (kameletsVersion != null) {
+                            v = kameletsVersion;
+                        } else {
+                            v = VersionHelper.extractKameletsVersion();
+                        }
                     }
                     if (v == null && g.equals("org.apache.camel.springboot")) {
                         v = camelVersion;

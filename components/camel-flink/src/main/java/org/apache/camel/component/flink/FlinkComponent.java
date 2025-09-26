@@ -45,6 +45,9 @@ public class FlinkComponent extends DefaultComponent {
 
     @Override
     protected Endpoint createEndpoint(String uri, String remaining, Map<String, Object> parameters) throws Exception {
+        if (remaining == null) {
+            throw new IllegalArgumentException("The endpointType must be configured in endpoint uri: " + uri);
+        }
         EndpointType type = getCamelContext().getTypeConverter().mandatoryConvertTo(EndpointType.class, remaining);
         return new FlinkEndpoint(uri, this, type);
     }

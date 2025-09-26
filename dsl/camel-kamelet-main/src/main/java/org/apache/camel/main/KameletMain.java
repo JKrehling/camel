@@ -64,7 +64,6 @@ import org.apache.camel.main.download.ExportPropertiesParser;
 import org.apache.camel.main.download.ExportTypeConverter;
 import org.apache.camel.main.download.JavaKnownImportsDownloader;
 import org.apache.camel.main.download.KameletAutowiredLifecycleStrategy;
-import org.apache.camel.main.download.KameletFallbackResourceResolver;
 import org.apache.camel.main.download.KameletMainInjector;
 import org.apache.camel.main.download.KnownDependenciesResolver;
 import org.apache.camel.main.download.KnownReposResolver;
@@ -83,6 +82,8 @@ import org.apache.camel.main.util.ExtraClassesClassLoader;
 import org.apache.camel.main.util.ExtraFilesClassLoader;
 import org.apache.camel.main.xml.blueprint.BlueprintXmlBeansHandler;
 import org.apache.camel.main.xml.spring.SpringXmlBeansHandler;
+import org.apache.camel.model.OnExceptionDefinition;
+import org.apache.camel.reifier.OnExceptionReifier;
 import org.apache.camel.reifier.ProcessorReifier;
 import org.apache.camel.spi.ClassResolver;
 import org.apache.camel.spi.CliConnector;
@@ -99,7 +100,6 @@ import org.apache.camel.spi.PeriodTaskResolver;
 import org.apache.camel.spi.PeriodTaskScheduler;
 import org.apache.camel.spi.Registry;
 import org.apache.camel.spi.ResourceLoader;
-import org.apache.camel.spi.ResourceResolver;
 import org.apache.camel.spi.RoutesLoader;
 import org.apache.camel.spi.TransformerResolver;
 import org.apache.camel.spi.UriFactoryResolver;
@@ -635,9 +635,6 @@ public class KameletMain extends MainCommandLineSupport {
             // add support for automatic downloaded needed JARs from java imports
             new JavaKnownImportsDownloader(answer, knownDeps);
 
-            // resource resolver fallback that can load from file and classpath
-            answer.getRegistry().bind(ResourceResolver.FALLBACK_RESOURCE_RESOLVER, new KameletFallbackResourceResolver(answer));
-
             // download class-resolver
             ClassResolver classResolver = new DependencyDownloaderClassResolver(answer, knownDeps, silent);
             answer.setClassResolver(classResolver);
@@ -790,6 +787,10 @@ public class KameletMain extends MainCommandLineSupport {
         answer.getTypeConverterRegistry().addTypeConverter(Byte.class, String.class, ec);
         answer.getTypeConverterRegistry().addTypeConverter(Boolean.class, String.class, ec);
         answer.getTypeConverterRegistry().addFallbackTypeConverter(ec, false);
+
+        // turn of validator in onException during export
+        ProcessorReifier.registerReifier(OnExceptionDefinition.class,
+                (route, def) -> new OnExceptionReifier(route, (OnExceptionDefinition) def, false));
     }
 
     private String getInstanceType() {
